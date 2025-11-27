@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+<header>Clientes</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="empleados.html">Empleados</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="citas.html">Citas</a>
+</nav>
+
+<div class="container">
+    <h2>Registrar Cliente</h2>
+
+    <form onsubmit="guardarCliente(); return false;">
+        <input id="c_nombre" type="text" placeholder="Nombre" required>
+        <input id="c_tel" type="text" placeholder="Teléfono">
+        <input id="c_correo" type="email" placeholder="Correo">
+        <button>Guardar</button>
+    </form>
+
+    <h2>Listado</h2>
+
+    <table>
+        <thead>
+            <tr><th>ID</th><th>Nombre</th><th>Teléfono</th><th>Correo</th></tr>
+        </thead>
+        <tbody id="tablaClientes"></tbody>
+    </table>
+</div>
+
+</body>
+</html>

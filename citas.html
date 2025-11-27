@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Citas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header>Citas</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="empleados.html">Empleados</a>
+    <a href="servicios.html">Servicios</a>
+</nav>
+
+<div class="container">
+
+    <h2>Crear Cita</h2>
+
+    <form onsubmit="guardarCita(); return false;">
+        <input id="ct_cliente" type="text" placeholder="ID Cliente" required>
+        <input id="ct_servicio" type="text" placeholder="ID Servicio" required>
+        <input id="ct_empleado" type="text" placeholder="ID Empleado" required>
+        <input id="ct_fecha" type="datetime-local" required>
+        <button>Crear Cita</button>
+    </form>
+
+    <h2>Listado</h2>
+
+    <table>
+        <thead>
+            <tr><th>ID</th><th>Cliente</th><th>Servicio</th><th>Empleado</th><th>Fecha</th><th>Estado</th></tr>
+        </thead>
+        <tbody id="tablaCitas"></tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

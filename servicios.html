@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header>Servicios</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="empleados.html">Empleados</a>
+    <a href="citas.html">Citas</a>
+</nav>
+
+<div class="container">
+
+    <h2>Registrar Servicio</h2>
+
+    <form onsubmit="guardarServicio(); return false;">
+        <input id="s_nombre" type="text" placeholder="Nombre del servicio" required>
+        <input id="s_precio" type="number" placeholder="Precio" required>
+        <button>Guardar</button>
+    </form>
+
+    <h2>Listado</h2>
+
+    <table>
+        <thead>
+            <tr><th>ID</th><th>Servicio</th><th>Precio</th></tr>
+        </thead>
+        <tbody id="tablaServicios"></tbody>
+    </table>
+</div>
+
+</body>
+</html>

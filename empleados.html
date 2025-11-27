@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Empleados</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header>Empleados</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="citas.html">Citas</a>
+</nav>
+
+<div class="container">
+
+    <h2>Registrar Empleado</h2>
+
+    <form onsubmit="guardarEmpleado(); return false;">
+        <input id="e_nombre" type="text" placeholder="Nombre" required>
+        <input id="e_rol" type="text" placeholder="Rol" required>
+        <input id="e_tel" type="text" placeholder="Teléfono">
+        <button>Guardar</button>
+    </form>
+
+    <h2>Listado</h2>
+
+    <table>
+        <thead>
+            <tr><th>ID</th><th>Nombre</th><th>Rol</th><th>Teléfono</th></tr>
+        </thead>
+        <tbody id="tablaEmpleados"></tbody>
+    </table>
+</div>
+
+</body>
+</html>
